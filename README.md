@@ -1,3 +1,3 @@
 # indiatourism-a
-This is my first Git Repository
-Author-Aarush Juneja
+This is my first Git Repository.
+Author-Aarush Juneja(25)
